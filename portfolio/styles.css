@@ -1,0 +1,154 @@
+body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f3f4f6; /* white background */
+            margin: 0;
+            padding: 0;
+            color: #334155; /* Dark color for text */
+            line-height: 1.6;
+        }
+
+      
+        .main-header {
+            background: linear-gradient(#064e3b 100%);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+            padding: 60px 20px;
+        }
+
+        .heading1 {
+            margin: 0;
+            font-size: 42px;
+            letter-spacing: 1px;
+        }
+
+        
+        .my-profile-pic {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+          
+        }
+
+        /* Sticky Navigation Bar */
+        .nav-menu {
+            background-color: #1e293b; /* Dark Slate Grey */
+            text-align: center;
+            padding: 16px 0;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        .nav-menu a {
+            color: #f8fafc;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 17px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .nav-menu a:hover {
+            color: #2dd4bf; /* Hover pe bright teal color */
+        }
+
+        /* Main Container */
+        .content-container {
+            width: 85%;
+            max-width: 850px;
+            margin: 40px auto;
+        }
+
+        /* Card Section ka naya aur premium design */
+        .card-section {
+            background-color: white;
+            padding: 35px;
+            margin-bottom: 35px;
+            border-radius: 12px;
+            /* Har card ke upar ek colored line */
+            border-top: 5px solid #0f766e; 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05); /* Bohot soft shadow */
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card-section:hover {
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        /* Headings inside cards */
+        .heading2 {
+            color: #0f766e;
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 10px;
+            margin-top: 0;
+            font-size: 24px;
+        }
+
+        /* Clean List Design */
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            padding: 12px 0;
+            font-size: 16.5px;
+            border-bottom: 1px solid #f1f5f9;
+        }
+        
+        ul li:last-child {
+            border-bottom: none;
+        }
+
+        /* Modern Table Design */
+        .education-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            border-radius: 8px;
+            overflow: hidden; /* Corners ko gol rakhne ke liye */
+        }
+
+        .education-table th, .education-table td {
+            border: 1px solid #e2e8f0;
+            padding: 16px;
+            text-align: left;
+        }
+
+        .education-table th {
+            background-color: #f8fafc;
+            color: #0f766e;
+            font-weight: 600;
+        }
+
+        .education-table tr:nth-child(even) {
+            background-color: #f8fafc;
+        }
+
+        .education-table tr:hover {
+            background-color: #f1f5f9;
+        }
+
+        /* Contact Details Styling */
+        .contact-details p {
+            font-size: 18px;
+            margin: 15px 0;
+            color: #334155;
+            font-weight: 500;
+        }
+
+        /* Footer */
+        .bottom-footer {
+            background-color: #1e293b;
+            color: #94a3b8;
+            text-align: center;
+            padding: 25px;
+            margin-top: 50px;
+        }
+
+
